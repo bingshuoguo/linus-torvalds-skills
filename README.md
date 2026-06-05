@@ -71,12 +71,30 @@ The skill can shape different engineering outputs:
 
 ## Install
 
-**Option A: Claude Code Plugin**
+**Option A: Claude Code Plugin (recommended)**
 
-Install this repository as a plugin directory or publish it through a plugin marketplace. The plugin metadata lives in:
+From within Claude Code, add this repository as a plugin marketplace:
 
 ```text
-.claude-plugin/plugin.json
+/plugin marketplace add bingshuoguo/linus-torvalds-skills
+```
+
+Then install the plugin:
+
+```text
+/plugin install linus-torvalds-skills@linus-torvalds-skills
+```
+
+Reload plugins so the skill becomes active:
+
+```text
+/reload-plugins
+```
+
+The marketplace metadata lives in:
+
+```text
+.claude-plugin/marketplace.json
 ```
 
 The skill entrypoint is:
@@ -88,6 +106,8 @@ skills/linus-guidelines/SKILL.md
 **Option B: Per-project instructions**
 
 Copy or merge [`linus-guidelines.md`](./linus-guidelines.md) into the target project's instruction file.
+
+**Private repository note:** This repository is private by default. Claude Code can install it only in environments that have GitHub access to `bingshuoguo/linus-torvalds-skills`. Make the repository public if you want anyone to install it directly.
 
 ## Using with Cursor
 

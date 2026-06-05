@@ -71,12 +71,30 @@ LLM 编码 Agent 常见的问题是：
 
 ## 安装
 
-**选项 A：Claude Code 插件**
+**选项 A：Claude Code 插件（推荐）**
 
-将本仓库作为插件目录安装，或通过插件市场发布。插件元数据位于：
+在 Claude Code 中，先将这个仓库添加为插件市场：
 
 ```text
-.claude-plugin/plugin.json
+/plugin marketplace add bingshuoguo/linus-torvalds-skills
+```
+
+然后安装插件：
+
+```text
+/plugin install linus-torvalds-skills@linus-torvalds-skills
+```
+
+重新加载插件，让 skill 生效：
+
+```text
+/reload-plugins
+```
+
+插件市场元数据位于：
+
+```text
+.claude-plugin/marketplace.json
 ```
 
 skill 入口位于：
@@ -88,6 +106,8 @@ skills/linus-guidelines/SKILL.md
 **选项 B：按项目使用**
 
 复制或合并 [`linus-guidelines.md`](./linus-guidelines.md) 到目标项目的指令文件中。
+
+**私有仓库说明：** 当前仓库默认是 private。Claude Code 只能在具备 `bingshuoguo/linus-torvalds-skills` 访问权限的环境中安装它。如果希望任何人都能直接安装，需要将仓库改为 public。
 
 ## 在 Cursor 中使用
 
