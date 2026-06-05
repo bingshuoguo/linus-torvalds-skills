@@ -1,0 +1,33 @@
+{
+  "name": "linus-torvalds-skills",
+  "id": "linus-torvalds-skills",
+  "owner": {
+    "name": "bingshuo.guo"
+  },
+  "metadata": {
+    "description": "Linus-inspired behavioral guidelines for code review, design risk analysis, implementation taste, simplicity, and backward compatibility",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "linus-torvalds-skills",
+      "source": "./",
+      "description": "Behavioral guidelines for Linus-style code review: Good Taste, Never Break Userspace, Pragmatism, and Simplicity Obsession",
+      "version": "1.0.0",
+      "author": {
+        "name": "bingshuo.guo"
+      },
+      "keywords": [
+        "guidelines",
+        "code-review",
+        "code-quality",
+        "refactoring",
+        "code-optimization",
+        "simplicity",
+        "linus",
+        "compatibility"
+      ],
+      "category": "workflow"
+    }
+  ]
+}
