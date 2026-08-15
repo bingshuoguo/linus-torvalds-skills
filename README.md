@@ -1,8 +1,10 @@
+
+
 # Linus-Inspired Engineering Taste Skills
 
 Behavioral guidelines for Claude Code, Codex, and Cursor inspired by Linus Torvalds' engineering taste: simple data structures, backward compatibility, pragmatic implementation, ruthless complexity reduction, and maintainable production-grade code.
 
-English | [简体中文](./README.zh.md)
+English | [简体中文](./README.zh.md) | [Examples](./EXAMPLES.md)
 
 ## The Problems
 
